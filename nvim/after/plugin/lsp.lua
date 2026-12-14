@@ -31,6 +31,7 @@ require("mason-tool-installer").setup({
     "codelldb",
     "delve",
     "debugpy",
+    "js-debug-adapter",
     -- rust-analyzer binary (rustaceanvim points at mason's install, not lspconfig)
     "rust-analyzer",
   },
